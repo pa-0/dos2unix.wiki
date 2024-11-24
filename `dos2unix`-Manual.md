@@ -1,26 +1,3 @@
-## Table of Contents
-
-- [NAME](https://github.com/pa-0/dos2unix/wiki/#NAME)
-- [SYNOPSIS](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#SYNOPSIS)
-- [DESCRIPTION](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#DESCRIPTION)
-- [OPTIONS](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#OPTIONS)
-- [MAC MODE](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#MAC-MODE)
-- [CONVERSION MODES](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#CONVERSION-MODES)
-- [UNICODE](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#UNICODE)
-- [Encodings](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#Encodings)
-- [Conversion](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#Conversion)
-- [Byte Order Mark](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#Byte-Order-Mark)
-- [Unicode file names on Windows](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#Unicode-file-names-on-Windows)
-- [Unicode examples](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#Unicode-examples)
-- [GB18030](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#GB18030)
-- [EXAMPLES](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#EXAMPLES)
-- [RECURSIVE CONVERSION](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#RECURSIVE-CONVERSION)
-- [LOCALIZATION](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#LOCALIZATION)
-- [RETURN VALUE](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#RETURN-VALUE)
-- [STANDARDS](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#STANDARDS)
-- [AUTHORS](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#AUTHORS)
-- [SEE ALSO](https://waterlan.home.xs4all.nl/dos2unix/man1/dos2unix.htm#SEE-ALSO)
-
 ## NAME
 dos2unix - DOS/Mac to Unix and vice versa text file format converter
 
